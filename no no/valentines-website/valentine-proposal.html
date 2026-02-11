@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💖</title>
+    <link rel="stylesheet" href="proposal-style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Hidden YouTube Player for reliable music -->
+        <div id="youtube-player" style="display:none"></div>
+
+        <!-- Magical Background Particles -->
+        <div class="bg-particles" id="bgParticles"></div>
+
+        <!-- Flying Birds -->
+        <div class="birds-container">
+            <div class="bird-container bird-1">
+                <div class="bird"></div>
+            </div>
+            <div class="bird-container bird-2">
+                <div class="bird"></div>
+            </div>
+            <div class="bird-container bird-3">
+                <div class="bird"></div>
+            </div>
+            <div class="bird-container bird-4">
+                <div class="bird"></div>
+            </div>
+        </div>
+
+        <!-- Floating Hearts Background -->
+        <div class="hearts-container">
+            <div class="heart">❤️</div>
+            <div class="heart">💕</div>
+            <div class="heart">💖</div>
+            <div class="heart">💘</div>
+            <div class="heart">💗</div>
+            <div class="heart">💓</div>
+            <div class="heart">💞</div>
+            <div class="heart">💝</div>
+        </div>
+
+        <!-- Main Proposal Section -->
+        <section class="proposal-section">
+            <div class="proposal-card">
+                <h1 class="main-question">Praloga 💖</h1>
+                <p class="proposal-text">Will You Be My Valentine? 💕</p>
+
+                <!-- Animated Buttons -->
+                <div class="buttons-container">
+                    <button class="yes-btn" id="yesBtn">Yes 💖</button>
+                    <button class="no-btn" id="noBtn">No 💔</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Celebration Section (appears after Yes) -->
+        <section class="celebration-section" id="celebrationSection">
+            <div class="celebration-content">
+                <h2>🎉 YAY! You Made Me So Happy! 🎉</h2>
+                <div class="confetti">
+                    <div class="confetti-piece"></div>
+                    <div class="confetti-piece"></div>
+                    <div class="confetti-piece"></div>
+                    <div class="confetti-piece"></div>
+                    <div class="confetti-piece"></div>
+                </div>
+                <p class="celebration-text">Now let's celebrate our love! 💖</p>
+                <button class="continue-btn" onclick="goToMainSite()">Continue to Our Love Story →</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="proposal-script.js"></script>
+</body>
+
+</html>

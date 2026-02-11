@@ -1,0 +1,522 @@
+/* Music Toggle Button */
+.music-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #ff4081, #f50057);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(255, 64, 129, 0.4);
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.music-toggle:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 64, 129, 0.6);
+}
+
+.music-toggle.playing {
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+    animation: musicPulse 2s infinite;
+}
+
+.music-toggle.playing:hover {
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.6);
+}
+
+.music-icon {
+    font-size: 18px;
+}
+
+.music-toggle.playing .music-icon {
+    animation: musicBounce 1s infinite;
+}
+
+@keyframes musicPulse {
+    0%, 100% {
+        box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+    }
+    50% {
+        box-shadow: 0 4px 25px rgba(76, 175, 80, 0.8);
+    }
+}
+
+@keyframes musicBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Floating Hearts Animation */
+.hearts-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.heart {
+    position: absolute;
+    font-size: 24px;
+    animation: float 6s ease-in-out infinite;
+    opacity: 0.7;
+}
+
+.heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+.heart:nth-child(2) { left: 20%; animation-delay: 1s; }
+.heart:nth-child(3) { left: 30%; animation-delay: 2s; }
+.heart:nth-child(4) { left: 40%; animation-delay: 3s; }
+.heart:nth-child(5) { left: 50%; animation-delay: 4s; }
+.heart:nth-child(6) { left: 60%; animation-delay: 5s; }
+.heart:nth-child(7) { left: 70%; animation-delay: 0.5s; }
+.heart:nth-child(8) { left: 80%; animation-delay: 1.5s; }
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.7;
+    }
+    90% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(-100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Header Styles */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+}
+
+.main-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 4rem;
+    color: #d81b60;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    margin-bottom: 15px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: #880e4f;
+    font-weight: 300;
+}
+
+/* Tamil Kavithai Section */
+.kavithai-section {
+    margin: 50px 0;
+}
+
+.kavithai-container {
+    display: flex;
+    justify-content: center;
+}
+
+.kavithai-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 600px;
+    border: 3px solid #d81b60;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.kavithai-card:hover {
+    transform: translateY(-10px);
+}
+
+.kavithai-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #ff4081, #f50057, #c51162);
+}
+
+.kavithai-card h2 {
+    color: #d81b60;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.kavithai-content {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.kavithai-content p {
+    margin: 8px 0;
+}
+
+/* Photo Frames Section */
+.frames-section {
+    margin: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #880e4f;
+    margin-bottom: 40px;
+    font-family: 'Dancing Script', cursive;
+}
+
+.frames-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+.frame {
+    perspective: 1000px;
+    height: 300px;
+}
+
+.frame-content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.frame:hover .frame-content {
+    transform: rotateY(180deg);
+}
+
+.frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.frame-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(216, 27, 96, 0.8), rgba(245, 0, 87, 0.8));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    border-radius: 15px;
+}
+
+.heart-icon {
+    font-size: 4rem;
+    animation: beat 1.5s infinite;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* Gifts Section */
+.gifts-section {
+    margin: 60px 0;
+}
+
+.gifts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+.gift {
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.gift:hover {
+    transform: translateY(-10px);
+}
+
+.gift-box {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 15px;
+    transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+.gift-box.closed {
+    transform: scale(1);
+}
+
+.gift-box.opened {
+    transform: scale(1.1) rotate(10deg);
+}
+
+.gift-box.opened .gift-top {
+    transform: translateY(-20px) rotateX(60deg);
+    background: #c51162;
+}
+
+.gift-box.opened .gift-body {
+    background: linear-gradient(45deg, #ff80ab, #ff4081);
+    box-shadow: 0 15px 30px rgba(245, 0, 87, 0.4);
+}
+
+.gift-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 30px;
+    background: #ff4081;
+    border-radius: 5px 5px 0 0;
+    transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-origin: top center;
+}
+
+.gift-body {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: #f50057;
+    border-radius: 0 0 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+.gift-icon {
+    font-size: 3rem;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    transition: all 0.5s ease;
+    position: absolute;
+}
+
+.closed-icon {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.opened-icon {
+    opacity: 0;
+    transform: scale(0.5);
+}
+
+.gift-box.opened .closed-icon {
+    opacity: 0;
+    transform: scale(0.5) rotate(-180deg);
+}
+
+.gift-box.opened .opened-icon {
+    opacity: 1;
+    transform: scale(1) rotate(360deg);
+    animation: popIn 0.5s ease 0.3s forwards;
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.5) rotate(0deg); }
+    70% { transform: scale(1.2) rotate(380deg); }
+    100% { transform: scale(1) rotate(360deg); }
+}
+
+.gift-name {
+    font-size: 1.2rem;
+    color: #880e4f;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.gift-box:hover {
+    transform: scale(1.05);
+}
+
+.gift-box.opened:hover {
+    transform: scale(1.15) rotate(10deg);
+}
+
+/* Message Section */
+.message-section {
+    margin: 60px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.message-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    max-width: 600px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    border: 3px solid #d81b60;
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.message-card h2 {
+    color: #d81b60;
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.message-card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+    margin: 10px 0;
+}
+
+.signature {
+    margin-top: 25px;
+    font-size: 1.3rem;
+    color: #f50057;
+    font-weight: 600;
+    font-style: italic;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: #880e4f;
+    font-size: 1.1rem;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .frames-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .gifts-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .kavithai-content {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .gifts-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .gift-box {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .gift-icon {
+        font-size: 2.5rem;
+    }
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Music Toggle Button -->
+    <div class="music-toggle" id="musicToggle">
+        <span class="music-icon" id="musicIcon">🎵</span>
+        <span class="music-text" id="musicText">Click Here - Play Music</span>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bgMusic" loop>
+        <source src="audio/Yendi-Unna-Na-Love-Panren.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <!-- Hearts floating animation -->
+        <div class="hearts-container">
+            <div class="heart">❤️</div>
+            <div class="heart">💕</div>
+            <div class="heart">💖</div>
+            <div class="heart">💘</div>
+            <div class="heart">💗</div>
+            <div class="heart">💓</div>
+            <div class="heart">💞</div>
+            <div class="heart">💝</div>
+        </div>
+
+        <!-- Header -->
+        <header class="header">
+            <h1 class="main-title">Happy Valentine's Day 💖</h1>
+            <p class="subtitle">உன்னை நேசிக்கிறேன் - I Love You</p>
+        </header>
+
+        <!-- Tamil Kavithai Section -->
+        <section class="kavithai-section">
+            <div class="kavithai-container">
+                <div class="kavithai-card">
+                    <h2>தமிழ் கவிதை 💌</h2>
+                    <div class="kavithai-content">
+                        <p>உன் கண்களில் பார்த்தேன் நான்</p>
+                        <p>உலகம் முழுவதும் காணேன்</p>
+                        <p>உன் மூச்சில் கலந்தேன் நான்</p>
+                        <p>வானம் முழுவதும் பறக்கேன்</p>
+                        <br>
+                        <p>உன் நெஞ்சில் வசிக்கிறேன் நான்</p>
+                        <p>உன் காதல் என் வாழ்வு</p>
+                        <p>இன்றும் நாளையும் எப்போதும்</p>
+                        <p>உன்னை நேசிக்கிறேன் 💕</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Frames Section -->
+        <section class="frames-section">
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <div class="frames-container">
+                <div class="frame frame-1">
+                    <div class="frame-content">
+                        <img src="images/memory1.jpg" alt="Memory 1">
+                        <div class="frame-overlay">
+                            <span class="heart-icon">💖</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="frame frame-2">
+                    <div class="frame-content">
+                        <img src="images/memory2.jpg" alt="Memory 2">
+                        <div class="frame-overlay">
+                            <span class="heart-icon">💕</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="frame frame-3">
+                    <div class="frame-content">
+                        <img src="images/memory3.jpg" alt="Memory 3">
+                        <div class="frame-overlay">
+                            <span class="heart-icon">💘</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="frame frame-4">
+                    <div class="frame-content">
+                        <img src="images/memory4.jpg" alt="Memory 4">
+                        <div class="frame-overlay">
+                            <span class="heart-icon">💗</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gifts Section -->
+        <section class="gifts-section">
+            <h2 class="section-title">Special Gifts for You 💝</h2>
+            <div class="gifts-container">
+                <div class="gift gift-1" id="bouquet">
+                    <div class="gift-box closed">
+                        <div class="gift-top"></div>
+                        <div class="gift-body">
+                            <span class="gift-icon closed-icon">🎁</span>
+                            <span class="gift-icon opened-icon">💐</span>
+                        </div>
+                    </div>
+                    <p class="gift-name">Flower Bouquet</p>
+                    <div class="gift-message">A beautiful bouquet of roses for you! 🌹</div>
+                </div>
+                <div class="gift gift-2" id="ring">
+                    <div class="gift-box closed">
+                        <div class="gift-top"></div>
+                        <div class="gift-body">
+                            <span class="gift-icon closed-icon">🎁</span>
+                            <span class="gift-icon opened-icon">💍</span>
+                        </div>
+                    </div>
+                    <p class="gift-name">Promise Ring</p>
+                    <div class="gift-message">A ring that symbolizes our forever love! 💍</div>
+                </div>
+                <div class="gift gift-3" id="teddy">
+                    <div class="gift-box closed">
+                        <div class="gift-top"></div>
+                        <div class="gift-body">
+                            <span class="gift-icon closed-icon">🎁</span>
+                            <span class="gift-icon opened-icon">🧸</span>
+                        </div>
+                    </div>
+                    <p class="gift-name">Cute Teddy</p>
+                    <div class="gift-message">A cuddly companion for when I'm away! 🧸</div>
+                </div>
+                <div class="gift gift-4" id="chocolate">
+                    <div class="gift-box closed">
+                        <div class="gift-top"></div>
+                        <div class="gift-body">
+                            <span class="gift-icon closed-icon">🎁</span>
+                            <span class="gift-icon opened-icon">🍫</span>
+                        </div>
+                    </div>
+                    <p class="gift-name">Chocolate Box</p>
+                </div>
+                <div class="gift gift-5" id="special-bouquet">
+                    <div class="gift-box closed">
+                        <div class="gift-top"></div>
+                        <div class="gift-body">
+                            <span class="gift-icon closed-icon">🎁</span>
+                            <span class="gift-icon opened-icon">🌹</span>
+                        </div>
+                    </div>
+                    <p class="gift-name">Special Bouquet</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Message -->
+        <section class="message-section">
+            <div class="message-card">
+                <h2>Forever & Always 💖</h2>
+                <p>Every moment with you is a treasure,</p>
+                <p>Every heartbeat whispers your name,</p>
+                <p>Every sunrise brings new reasons to love you,</p>
+                <p>Happy Valentine's Day, my everything! 💕</p>
+                <div class="signature">With all my love ❤️</div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with 💖 for my Valentine</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praloga's Valentine 💖</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .loading-screen {
+            text-align: center;
+            color: #d81b60;
+        }
+        
+        .loading-text {
+            font-size: 2rem;
+            font-family: 'Dancing Script', cursive;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+        
+        .hearts-loader {
+            font-size: 3rem;
+            animation: beat 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loading-screen">
+        <div class="loading-text">Preparing Something Special for Praloga 💖</div>
+        <div class="hearts-loader">💝</div>
+    </div>
+    
+    <script>
+        // Redirect to proposal page after 3 seconds
+        setTimeout(() => {
+            window.location.href = 'valentine-proposal.html';
+        }, 3000);
+    </script>
+</body>
+</html>
